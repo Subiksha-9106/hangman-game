@@ -1,0 +1,206 @@
+{
+ "Animals": {
+  "Easy": [
+   "cat:Purrs and chases mice",
+   "dog:Loyal pet that barks",
+   "lion:Big cat with a mane"
+  ],
+  "Medium": [
+   "elephant:Large land animal with a trunk",
+   "giraffe:Has a very long neck",
+   "penguin:Bird that swims but cannot fly"
+  ],
+  "Hard": [
+   "chameleon:Changes its skin colour",
+   "platypus:Egg-laying mammal with a bill",
+   "armadillo:Wears bony armour"
+  ]
+ },
+ "Fruits and Vegetables": {
+  "Easy": [
+   "apple:Keeps the doctor away",
+   "mango:King of fruits",
+   "carrot:Orange root"
+  ],
+  "Medium": [
+   "pumpkin:Carved at Halloween",
+   "spinach:Leafy green rich in iron",
+   "papaya:Orange tropical fruit with black seeds"
+  ],
+  "Hard": [
+   "pomegranate:Full of ruby seeds",
+   "artichoke:Edible flower bud with a heart",
+   "persimmon:Orange autumn fruit from East Asia"
+  ]
+ },
+ "Technology": {
+  "Easy": [
+   "phone:Used to make calls",
+   "mouse:Pointing device",
+   "robot:Programmable machine"
+  ],
+  "Medium": [
+   "keyboard:You type on it",
+   "internet:Global network",
+   "battery:Stores electrical energy"
+  ],
+  "Hard": [
+   "semiconductor:Material inside chips",
+   "cryptography:Science of secret codes",
+   "bandwidth:Data capacity of a link"
+  ]
+ },
+ "Programming": {
+  "Easy": [
+   "loop:Repeats code",
+   "code:What developers write",
+   "list:Ordered collection"
+  ],
+  "Medium": [
+   "python:Language sharing its name with a snake",
+   "function:Reusable block of code",
+   "variable:Named value"
+  ],
+  "Hard": [
+   "recursion:A function calling itself",
+   "polymorphism:One interface with many forms",
+   "encapsulation:Bundling data with its methods"
+  ]
+ },
+ "Countries": {
+  "Easy": [
+   "india:Its capital is New Delhi",
+   "china:Home of the Great Wall",
+   "egypt:Land of pyramids"
+  ],
+  "Medium": [
+   "brazil:Largest South American nation",
+   "canada:Maple leaf flag",
+   "norway:Famous for fjords"
+  ],
+  "Hard": [
+   "kyrgyzstan:Central Asian land of mountains",
+   "liechtenstein:Tiny state between Austria and Switzerland",
+   "mozambique:African nation facing Madagascar"
+  ]
+ },
+ "Cities": {
+  "Easy": [
+   "paris:Has the Eiffel Tower",
+   "delhi:Home of the Red Fort",
+   "rome:Has the Colosseum"
+  ],
+  "Medium": [
+   "chennai:Capital of Tamil Nadu",
+   "istanbul:Spans Europe and Asia",
+   "sydney:Famous opera house"
+  ],
+  "Hard": [
+   "reykjavik:Capital of Iceland",
+   "ljubljana:Capital of Slovenia",
+   "ulaanbaatar:Capital of Mongolia"
+  ]
+ },
+ "Sports": {
+  "Easy": [
+   "golf:Clubs and holes",
+   "chess:Ends in checkmate",
+   "judo:Japanese throwing sport"
+  ],
+  "Medium": [
+   "cricket:Bats and wickets",
+   "tennis:Played at Wimbledon",
+   "hockey:Sticks and goals"
+  ],
+  "Hard": [
+   "badminton:Uses a shuttlecock",
+   "equestrian:Sport on horseback",
+   "pentathlon:Contest of five events"
+  ]
+ },
+ "Movies": {
+  "Easy": [
+   "jaws:A shark terrorises a town",
+   "coco:Boy visits the Land of the Dead",
+   "rocky:A boxer gets his big shot"
+  ],
+  "Medium": [
+   "titanic:A doomed ocean liner",
+   "avatar:Blue people on Pandora",
+   "gladiator:A Roman general fights in the arena"
+  ],
+  "Hard": [
+   "inception:Planting ideas inside dreams",
+   "interstellar:Space travel through a wormhole",
+   "casablanca:Wartime romance set in Morocco"
+  ]
+ },
+ "Science": {
+  "Easy": [
+   "atom:Basic unit of an element",
+   "cell:Basic unit of life",
+   "moon:Orbits the Earth"
+  ],
+  "Medium": [
+   "gravity:Pulls things down",
+   "oxygen:Gas we breathe to live",
+   "magnet:Attracts iron"
+  ],
+  "Hard": [
+   "photosynthesis:How plants make food",
+   "mitochondria:Powerhouse of the cell",
+   "electromagnetism:Links electricity and magnets"
+  ]
+ },
+ "General Knowledge": {
+  "Easy": [
+   "book:Has pages",
+   "clock:Tells the time",
+   "money:Used to buy things"
+  ],
+  "Medium": [
+   "library:Where books are borrowed",
+   "compass:Points north",
+   "passport:Needed to travel abroad"
+  ],
+  "Hard": [
+   "democracy:Rule by the people",
+   "archipelago:A chain of islands",
+   "hieroglyph:Ancient Egyptian picture symbol"
+  ]
+ },
+ "Food": {
+  "Easy": [
+   "rice:Staple grain",
+   "bread:Baked from dough",
+   "soup:Eaten with a spoon"
+  ],
+  "Medium": [
+   "biryani:Spiced layered rice dish",
+   "noodles:Long thin strands",
+   "pancake:Flat cake cooked in a pan"
+  ],
+  "Hard": [
+   "bruschetta:Italian toast with toppings",
+   "ratatouille:French vegetable stew",
+   "quesadilla:Folded tortilla with cheese"
+  ]
+ },
+ "Nature": {
+  "Easy": [
+   "tree:Has a trunk and leaves",
+   "rain:Falls from clouds",
+   "river:Flows to the sea"
+  ],
+  "Medium": [
+   "volcano:Erupts lava",
+   "rainbow:Seven colours in the sky",
+   "glacier:Slow river of ice"
+  ],
+  "Hard": [
+   "stalactite:Hangs from a cave ceiling",
+   "bioluminescence:Light made by living things",
+   "permafrost:Ground that stays frozen"
+  ]
+ }
+}

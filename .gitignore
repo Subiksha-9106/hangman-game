@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+data/settings.json
+data/statistics.json
+data/leaderboard.json
