@@ -1,22 +1,23 @@
-# Hangman: Ultimate Word Guessing Game
-Python 3 + Pygame. 12 categories, 3 difficulties, hints, scoring, timer, leaderboard, statistics.
+Hangman: Ultimate Word Guessing Game is a desktop word-guessing game built with Python and Pygame.
 
-## Run in VS Code (Windows)
-1. Install Python 3 (tick "Add to PATH") and the VS Code Python extension.
-2. Extract the zip, then File > Open Folder > `hangman_game`.
-3. Terminal > New Terminal:
+Players select a category and difficulty, then guess the hidden word by clicking the on-screen keyboard or typing letters from A–Z. Every incorrect guess adds another part to the hangman drawing. Players can use hints, but hints reduce the score.
 
-       python -m venv .venv
-       .venv\Scripts\activate
-       pip install -r requirements.txt
-       python main.py
+The game includes:
 
-If PowerShell blocks activation: `Set-ExecutionPolicy -Scope Process Bypass`.
-If pygame fails to install on a very new Python: `pip install pygame-ce`.
-
-## Controls
-Click or type A-Z to guess. Esc returns to the menu. Set your name in Settings.
-
-## Notes
-Sounds and music are generated in code, so no asset files are needed.
-Save files are created in `data/`. Unfinished rounds are not recorded.
+12 word categories
+Easy, Medium, and Hard difficulty levels
+Random category and word selection
+On-screen keyboard and physical keyboard controls
+Hints with additional clue options
+Optional countdown timer
+Difficulty-based scoring multipliers
+Animated hangman drawing
+Generated sound effects and background music
+Adjustable sound, music, and volume settings
+Player name customization
+Top-10 leaderboard
+Game statistics and category/difficulty records
+Persistent JSON settings and save data
+Resizable Pygame window
+Help and instructions screen
+The game uses Pygame for graphics and input, while sound effects and music are generated at runtime. It does not require external audio or image assets. Save files are stored in the data/ folder.
